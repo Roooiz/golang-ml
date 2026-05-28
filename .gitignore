@@ -1,0 +1,30 @@
+# Артефакты экспериментов
+experiments/**/bin/
+experiments/**/venv/
+experiments/**/__pycache__/
+experiments/**/*.pyc
+experiments/**/.mypy_cache/
+
+# Данные и модели (храните только ссылки или маленькие примеры)
+# (игнорировать на любом уровне вложенности)
+**/data/*.csv
+**/data/*.json
+**/data/*.parquet
+**/data/*.bin
+**/data/*.onnx
+**/data/*.pt
+**/data/*.pt
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Go (если останется в корне)
+*.exe
+*.dll
+*.so
+*.dylib
+vendor/
